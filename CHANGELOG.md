@@ -5,6 +5,10 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), ver
 
 ## [Non publié]
 
+### Corrigé
+- Build EAS impossible depuis GitHub : l'application est reliée au projet Expo `axis`
+  (compte `lyx-kail-tech`, `owner` et `extra.eas.projectId` dans `app.config.ts`).
+
 ## [0.1.0] - 2026-11-28
 
 ### Ajouté

@@ -22,6 +22,9 @@ export function androidVersionCode(version: string): number {
 // Les builds de développement la gardent (connexion au serveur Metro).
 const offline = process.env.AXIS_OFFLINE === '1';
 
+// Projet Expo (expo.dev, compte lyx-kail-tech). Identifiant public, pas un secret.
+const EAS_PROJECT_ID = '4371fb29-4ea4-4da5-86fb-54defa074a2d';
+
 // Permissions ajoutées par défaut par Expo et inutiles à Axis : retirées du manifeste.
 const UNUSED_PERMISSIONS = [
   'android.permission.READ_EXTERNAL_STORAGE',
@@ -33,6 +36,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
   name: 'Axis',
   slug: 'axis',
+  owner: 'lyx-kail-tech',
   version: pkg.version,
   orientation: 'portrait',
   icon: './assets/images/icon.png',
@@ -70,6 +74,10 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     ['expo-sqlite', { useSQLCipher: true }],
     ['expo-secure-store', { configureAndroidBackup: true }],
   ],
+  extra: {
+    ...config.extra,
+    eas: { projectId: EAS_PROJECT_ID },
+  },
   experiments: {
     typedRoutes: true,
     reactCompiler: true,

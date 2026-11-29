@@ -31,12 +31,12 @@ npm run check        # lint + types + tests
 
 ```powershell
 npx eas-cli@latest login
-npx eas-cli@latest init          # une seule fois : relie le projet à votre compte Expo
 npx eas-cli@latest build -p android --profile preview
 ```
 
-`eas init` affiche un `projectId` : ajoutez-le dans `app.config.ts` (`extra: { eas: { projectId: '…' } }`)
-s'il ne peut pas l'écrire lui-même (configuration dynamique).
+Le projet est déjà relié au projet Expo `axis` du compte `lyx-kail-tech` (`app.config.ts`). Sans outil
+local, le build peut aussi être lancé depuis expo.dev › projet axis › Builds › « Build from GitHub »
+(profil `preview`, plateforme Android).
 
 À la fin du build, ouvrez le lien sur le téléphone, téléchargez l'APK et autorisez l'installation depuis
 cette source. Le profil `preview` produit une app **sans accès Internet**.
