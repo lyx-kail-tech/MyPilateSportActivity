@@ -1,0 +1,420 @@
+{
+  "formatVersion": "1.0.0",
+  "exercises": [
+    {
+      "id": "respiration-laterale",
+      "name": "Respiration latérale",
+      "classicName": "Lateral breathing",
+      "level": "debutant",
+      "zones": ["abdos", "corps"],
+      "goals": ["posture", "detente"],
+      "principles": ["respiration", "centrage", "concentration"],
+      "durationSec": 60,
+      "repetitions": "6 à 8 respirations",
+      "poses": ["supine-hook-breath-out", "supine-hook-breath-in"],
+      "frameMs": 3000,
+      "summary": "La base de toute la méthode : respirer dans les côtes en gardant le ventre engagé.",
+      "steps": [
+        "Allongez-vous sur le dos, genoux pliés, pieds à plat écartés de la largeur du bassin.",
+        "Posez les mains sur le bas des côtes.",
+        "Inspirez par le nez : les côtes s'écartent sous vos mains, le ventre reste plat.",
+        "Expirez longuement par la bouche : les côtes se referment, le nombril rentre doucement vers la colonne."
+      ],
+      "breathing": "Inspiration 4 temps, expiration 6 temps.",
+      "mistakes": ["Gonfler le ventre à l'inspiration.", "Hausser les épaules.", "Forcer jusqu'au vertige."],
+      "precautions": ["Si la tête tourne, reprenez une respiration normale."]
+    },
+    {
+      "id": "bascule-du-bassin",
+      "name": "Bascule du bassin",
+      "classicName": "Pelvic tilt",
+      "level": "debutant",
+      "zones": ["abdos", "dos"],
+      "goals": ["dos", "posture"],
+      "principles": ["centrage", "controle", "precision"],
+      "durationSec": 60,
+      "repetitions": "8 à 10 fois",
+      "poses": ["supine-hook", "pelvic-tilt"],
+      "frameMs": 2500,
+      "summary": "Apprendre à mobiliser le bassin et à trouver la position neutre du dos.",
+      "steps": [
+        "Allongé sur le dos, genoux pliés, bras le long du corps, dos en position neutre (léger creux lombaire).",
+        "En expirant, basculez le bassin pour rapprocher le bas du dos du tapis, sans pousser avec les pieds.",
+        "En inspirant, revenez en position neutre."
+      ],
+      "breathing": "Expirez en basculant, inspirez en revenant.",
+      "mistakes": ["Décoller les fesses du tapis.", "Serrer les fessiers au lieu d'engager les abdominaux."],
+      "precautions": ["Gardez de petites amplitudes en cas de douleur lombaire."]
+    },
+    {
+      "id": "pont",
+      "name": "Pont (enroulé du bassin)",
+      "classicName": "Pelvic curl",
+      "level": "debutant",
+      "zones": ["fessiers", "dos", "jambes"],
+      "goals": ["dos", "renforcement"],
+      "principles": ["controle", "precision", "fluidite"],
+      "durationSec": 75,
+      "repetitions": "6 à 8 fois",
+      "poses": ["supine-hook", "bridge"],
+      "frameMs": 3000,
+      "summary": "Dérouler la colonne vertèbre par vertèbre pour renforcer fessiers et ischio-jambiers.",
+      "steps": [
+        "Allongé sur le dos, genoux pliés, pieds parallèles, bras le long du corps.",
+        "En expirant, basculez le bassin puis décollez le dos du tapis vertèbre par vertèbre, jusqu'aux omoplates.",
+        "Inspirez en haut : la ligne genoux, hanches, épaules est droite.",
+        "En expirant, redescendez en posant chaque vertèbre, du haut du dos jusqu'au bassin."
+      ],
+      "breathing": "Expirez pour monter, inspirez en haut, expirez pour descendre.",
+      "mistakes": ["Monter trop haut et cambrer le bas du dos.", "Laisser les genoux s'écarter."],
+      "precautions": ["Ne mettez pas de poids sur la nuque."]
+    },
+    {
+      "id": "hundred",
+      "name": "Le Cent",
+      "classicName": "Hundred",
+      "level": "intermediaire",
+      "zones": ["abdos"],
+      "goals": ["renforcement"],
+      "principles": ["respiration", "centrage", "controle"],
+      "durationSec": 100,
+      "repetitions": "10 cycles de 10 battements",
+      "poses": ["hundred-a", "hundred-b"],
+      "frameMs": 600,
+      "summary": "L'exercice d'échauffement classique : battements de bras rythmés par la respiration.",
+      "steps": [
+        "Allongé sur le dos, jambes en table (genoux au-dessus des hanches, tibias parallèles au sol).",
+        "Enroulez la tête et le haut du dos jusqu'à la pointe des omoplates, regard vers le ventre.",
+        "Bras tendus le long du corps, quelques centimètres au-dessus du sol.",
+        "Battez les bras de haut en bas, petit et vif : 5 battements en inspirant, 5 en expirant."
+      ],
+      "breathing": "5 temps d'inspiration, 5 temps d'expiration, 10 fois.",
+      "mistakes": ["Tirer sur la nuque.", "Laisser le ventre se bomber.", "Battre des bras avec les épaules."],
+      "precautions": [
+        "Variante facile : pieds au sol, tête posée.",
+        "Évitez en cas de douleur à la nuque ou de diastasis des grands droits non suivi."
+      ]
+    },
+    {
+      "id": "roll-up",
+      "name": "Enroulé de la colonne",
+      "classicName": "Roll-up",
+      "level": "intermediaire",
+      "zones": ["abdos", "dos"],
+      "goals": ["souplesse", "renforcement"],
+      "principles": ["controle", "fluidite", "precision"],
+      "durationSec": 90,
+      "repetitions": "5 à 6 fois",
+      "poses": ["supine-arms-overhead", "seated-fold"],
+      "frameMs": 3500,
+      "summary": "S'enrouler du sol jusqu'à l'assise, puis se dérouler lentement.",
+      "steps": [
+        "Allongé sur le dos, jambes tendues et serrées, bras au-dessus de la tête.",
+        "Inspirez en amenant les bras vers le plafond, puis enroulez la tête et les épaules.",
+        "Expirez en continuant à vous enrouler jusqu'à être assis, penché au-dessus des jambes.",
+        "Inspirez, puis expirez en déroulant le dos vertèbre par vertèbre jusqu'au sol."
+      ],
+      "breathing": "Inspirez pour lancer, expirez pour vous enrouler et pour vous dérouler.",
+      "mistakes": ["Prendre de l'élan avec les bras.", "Décoller les jambes du sol."],
+      "precautions": [
+        "Variante : genoux pliés.",
+        "Évitez en cas d'ostéoporose ou de hernie discale sans avis médical."
+      ]
+    },
+    {
+      "id": "cercles-de-jambe",
+      "name": "Cercles de jambe",
+      "classicName": "Single leg circle",
+      "level": "debutant",
+      "zones": ["jambes", "abdos"],
+      "goals": ["souplesse", "posture"],
+      "principles": ["centrage", "controle", "precision"],
+      "durationSec": 90,
+      "repetitions": "5 cercles dans chaque sens, par jambe",
+      "poses": ["leg-circle-a", "leg-circle-b", "leg-circle-c"],
+      "frameMs": 1400,
+      "summary": "Mobiliser la hanche en gardant le bassin parfaitement stable.",
+      "steps": [
+        "Allongé sur le dos, une jambe tendue au sol, l'autre tendue vers le plafond.",
+        "Dessinez un cercle avec la jambe levée : vers l'intérieur, vers le bas, vers l'extérieur, retour en haut.",
+        "Le bassin ne bouge pas. Faites 5 cercles, inversez le sens, puis changez de jambe."
+      ],
+      "breathing": "Inspirez sur la première moitié du cercle, expirez sur la seconde.",
+      "mistakes": ["Faire des cercles trop grands qui font rouler le bassin."],
+      "precautions": ["Pliez la jambe au sol si l'arrière de la cuisse tire."]
+    },
+    {
+      "id": "rouler-comme-une-balle",
+      "name": "Rouler comme une balle",
+      "classicName": "Rolling like a ball",
+      "level": "intermediaire",
+      "zones": ["abdos", "dos"],
+      "goals": ["souplesse"],
+      "principles": ["controle", "centrage", "fluidite"],
+      "durationSec": 60,
+      "repetitions": "6 à 8 fois",
+      "poses": ["ball-balance", "ball-rolled"],
+      "frameMs": 1500,
+      "summary": "Masser le dos en roulant, en gardant la forme d'une balle.",
+      "steps": [
+        "Assis, genoux contre la poitrine, mains sur les tibias, pieds décollés : trouvez l'équilibre sur les ischions.",
+        "Inspirez en roulant vers l'arrière jusqu'aux omoplates (jamais sur la nuque).",
+        "Expirez en revenant à l'équilibre, sans poser les pieds."
+      ],
+      "breathing": "Inspirez en arrière, expirez en revenant.",
+      "mistakes": ["Ouvrir la forme en cours de route.", "Rouler jusqu'à la tête."],
+      "precautions": ["Sur un tapis épais uniquement.", "Évitez en cas de problème de dos ou de nuque."]
+    },
+    {
+      "id": "etirement-une-jambe",
+      "name": "Étirement d'une jambe",
+      "classicName": "Single leg stretch",
+      "level": "intermediaire",
+      "zones": ["abdos", "jambes"],
+      "goals": ["renforcement"],
+      "principles": ["centrage", "controle", "fluidite"],
+      "durationSec": 60,
+      "repetitions": "8 à 10 fois par jambe",
+      "poses": ["single-leg-a", "single-leg-b"],
+      "frameMs": 1200,
+      "summary": "Alterner les jambes en gardant le haut du corps enroulé et stable.",
+      "steps": [
+        "Allongé, enroulez la tête et les épaules.",
+        "Ramenez un genou vers la poitrine, mains sur la jambe, l'autre jambe tendue en diagonale.",
+        "Changez de jambe en rythme, sans que le buste ne bouge."
+      ],
+      "breathing": "Inspirez sur deux changements, expirez sur deux changements.",
+      "mistakes": ["Laisser le bas du dos se creuser.", "Tirer sur la nuque."],
+      "precautions": ["Montez la jambe tendue plus haut pour soulager le dos."]
+    },
+    {
+      "id": "etirement-deux-jambes",
+      "name": "Étirement des deux jambes",
+      "classicName": "Double leg stretch",
+      "level": "intermediaire",
+      "zones": ["abdos", "corps"],
+      "goals": ["renforcement"],
+      "principles": ["respiration", "centrage", "controle"],
+      "durationSec": 60,
+      "repetitions": "6 à 8 fois",
+      "poses": ["double-leg-a", "double-leg-b"],
+      "frameMs": 2000,
+      "summary": "S'étirer dans les deux directions en gardant le centre fixe.",
+      "steps": [
+        "Allongé, tête et épaules enroulées, genoux contre la poitrine, mains sur les tibias.",
+        "En inspirant, tendez les bras derrière la tête et les jambes en diagonale.",
+        "En expirant, faites un cercle avec les bras et ramenez les genoux."
+      ],
+      "breathing": "Inspirez en vous allongeant, expirez en vous regroupant.",
+      "mistakes": ["Laisser la tête retomber quand les bras passent derrière."],
+      "precautions": ["Gardez les jambes plus hautes si le dos se creuse."]
+    },
+    {
+      "id": "etirement-colonne",
+      "name": "Étirement de la colonne",
+      "classicName": "Spine stretch forward",
+      "level": "debutant",
+      "zones": ["dos", "jambes"],
+      "goals": ["souplesse", "dos"],
+      "principles": ["respiration", "precision", "fluidite"],
+      "durationSec": 60,
+      "repetitions": "5 fois",
+      "poses": ["seated-tall", "seated-round"],
+      "frameMs": 3000,
+      "summary": "Assouplir le dos en s'enroulant vers l'avant depuis une assise grandie.",
+      "steps": [
+        "Assis, jambes tendues écartées de la largeur du tapis, pieds fléchis, dos bien droit.",
+        "Bras tendus devant vous à hauteur d'épaules.",
+        "En expirant, enroulez la tête puis le dos vers l'avant comme pour passer au-dessus d'un ballon.",
+        "En inspirant, redressez-vous vertèbre par vertèbre."
+      ],
+      "breathing": "Expirez en vous enroulant, inspirez en vous redressant.",
+      "mistakes": ["Plonger vers l'avant en gardant le dos plat."],
+      "precautions": ["Pliez les genoux ou asseyez-vous sur un coussin si le dos s'arrondit à l'assise."]
+    },
+    {
+      "id": "cygne",
+      "name": "Cygne (préparation)",
+      "classicName": "Swan prep",
+      "level": "debutant",
+      "zones": ["dos"],
+      "goals": ["posture", "dos"],
+      "principles": ["controle", "precision", "concentration"],
+      "durationSec": 60,
+      "repetitions": "5 à 6 fois",
+      "poses": ["prone-rest", "swan-up"],
+      "frameMs": 3000,
+      "summary": "Renforcer les muscles du dos en grandissant la colonne vers l'avant.",
+      "steps": [
+        "Allongé sur le ventre, mains sous les épaules, coudes près du corps, front vers le tapis.",
+        "En inspirant, allongez la nuque et décollez la tête puis la poitrine, sans pousser fort sur les mains.",
+        "En expirant, redescendez en douceur."
+      ],
+      "breathing": "Inspirez en montant, expirez en descendant.",
+      "mistakes": ["Casser la nuque en regardant vers le haut.", "Serrer les fessiers à l'excès."],
+      "precautions": ["Restez bas si le bas du dos se plaint."]
+    },
+    {
+      "id": "nage",
+      "name": "Nage",
+      "classicName": "Swimming",
+      "level": "intermediaire",
+      "zones": ["dos", "fessiers", "bras"],
+      "goals": ["posture", "renforcement"],
+      "principles": ["centrage", "fluidite", "respiration"],
+      "durationSec": 45,
+      "repetitions": "4 cycles de 10 battements",
+      "poses": ["swim-a", "swim-b"],
+      "frameMs": 700,
+      "summary": "Battre bras et jambes opposés en gardant le tronc long et stable.",
+      "steps": [
+        "Allongé sur le ventre, bras tendus devant, jambes tendues.",
+        "Décollez légèrement bras, tête et jambes, ventre engagé.",
+        "Alternez bras droit et jambe gauche, puis bras gauche et jambe droite, en petits battements rapides."
+      ],
+      "breathing": "5 temps d'inspiration, 5 temps d'expiration.",
+      "mistakes": ["Monter trop haut et creuser les lombaires."],
+      "precautions": ["Variante : à quatre pattes, en tendant bras et jambe opposés."]
+    },
+    {
+      "id": "battement-lateral",
+      "name": "Battement latéral",
+      "classicName": "Side kick (élévation)",
+      "level": "debutant",
+      "zones": ["fessiers", "jambes"],
+      "goals": ["renforcement"],
+      "principles": ["centrage", "controle", "precision"],
+      "durationSec": 60,
+      "repetitions": "10 fois par côté",
+      "poses": ["side-lying", "side-leg-lift"],
+      "frameMs": 1800,
+      "summary": "Renforcer le moyen fessier, allongé sur le côté, tronc immobile.",
+      "steps": [
+        "Allongé sur le côté, la tête sur la main ou sur le bras, jambes tendues un peu en avant du corps.",
+        "Montez la jambe du dessus, pied fléchi, sans faire basculer le bassin.",
+        "Redescendez avec contrôle, sans poser la jambe."
+      ],
+      "breathing": "Expirez en montant, inspirez en descendant.",
+      "mistakes": ["Laisser le bassin rouler vers l'arrière.", "Monter trop haut."],
+      "precautions": ["Pliez la jambe du dessous pour plus de stabilité."]
+    },
+    {
+      "id": "planche",
+      "name": "Planche et levé de jambe",
+      "classicName": "Leg pull front (préparation)",
+      "level": "intermediaire",
+      "zones": ["corps", "bras", "abdos"],
+      "goals": ["renforcement"],
+      "principles": ["centrage", "controle", "concentration"],
+      "durationSec": 45,
+      "repetitions": "30 s de planche, puis 4 levés par jambe",
+      "poses": ["plank", "plank-leg-lift"],
+      "frameMs": 2000,
+      "summary": "Gainage complet du corps, puis levé de jambe sans bouger le bassin.",
+      "steps": [
+        "Mains sous les épaules, bras tendus, corps aligné de la tête aux talons.",
+        "Tenez la position en respirant, ventre engagé.",
+        "Levez une jambe tendue sans que le bassin ne tourne ni ne s'affaisse, puis changez."
+      ],
+      "breathing": "Respiration continue, ne bloquez pas.",
+      "mistakes": ["Laisser le bassin tomber.", "Enfoncer la tête dans les épaules."],
+      "precautions": [
+        "Variante : genoux au sol.",
+        "Évitez en cas de douleur aux poignets ou aux épaules."
+      ]
+    },
+    {
+      "id": "scie",
+      "name": "Scie",
+      "classicName": "Saw",
+      "level": "intermediaire",
+      "zones": ["dos", "jambes"],
+      "goals": ["souplesse"],
+      "principles": ["respiration", "precision", "fluidite"],
+      "durationSec": 60,
+      "repetitions": "4 fois de chaque côté",
+      "poses": ["saw-a", "saw-b"],
+      "frameMs": 3000,
+      "summary": "Rotation et enroulement du dos pour étirer la colonne et l'arrière des jambes.",
+      "steps": [
+        "Assis, jambes écartées, bras ouverts à l'horizontale, dos grandi.",
+        "Inspirez en tournant le buste vers une jambe.",
+        "Expirez en enroulant le dos : la main opposée « scie » vers le petit orteil, l'autre bras part en arrière.",
+        "Inspirez en vous redressant, puis revenez au centre."
+      ],
+      "breathing": "Inspirez pour tourner, expirez pour vous enrouler.",
+      "mistakes": ["Décoller les fesses en tournant."],
+      "precautions": ["Pliez légèrement les genoux si l'arrière des cuisses tire."]
+    },
+    {
+      "id": "teaser",
+      "name": "Teaser",
+      "classicName": "Teaser",
+      "level": "avance",
+      "zones": ["abdos", "corps"],
+      "goals": ["renforcement"],
+      "principles": ["centrage", "controle", "concentration"],
+      "durationSec": 60,
+      "repetitions": "3 à 5 fois",
+      "poses": ["supine-arms-overhead", "teaser-up"],
+      "frameMs": 3500,
+      "summary": "Monter en équilibre en V sur les ischions : l'exercice signature du Pilates.",
+      "steps": [
+        "Allongé, bras au-dessus de la tête, jambes tendues à 45°.",
+        "Inspirez en amenant les bras vers l'avant et en enroulant le haut du corps.",
+        "Expirez en montant jusqu'au V, bras parallèles aux jambes.",
+        "Inspirez en haut, puis déroulez la colonne avec contrôle en expirant."
+      ],
+      "breathing": "Expirez pour monter et pour descendre.",
+      "mistakes": ["Monter d'un coup avec l'élan des bras.", "Creuser le dos en haut."],
+      "precautions": [
+        "Commencez avec une jambe pliée et le pied au sol.",
+        "Réservé aux pratiquants à l'aise avec l'enroulé de la colonne."
+      ]
+    },
+    {
+      "id": "ciseaux",
+      "name": "Ciseaux",
+      "classicName": "Scissors",
+      "level": "intermediaire",
+      "zones": ["abdos", "jambes"],
+      "goals": ["souplesse", "renforcement"],
+      "principles": ["centrage", "fluidite", "precision"],
+      "durationSec": 60,
+      "repetitions": "8 fois par jambe",
+      "poses": ["scissors-a", "scissors-b"],
+      "frameMs": 1300,
+      "summary": "Alterner les jambes tendues comme des lames de ciseaux.",
+      "steps": [
+        "Allongé, tête et épaules enroulées, une jambe tendue vers le plafond, l'autre en diagonale basse.",
+        "Tenez la jambe haute derrière la cuisse ou le mollet.",
+        "Changez de jambe en passant par le haut, avec deux petites pulsations à chaque fois."
+      ],
+      "breathing": "Inspirez sur un changement, expirez sur le suivant.",
+      "mistakes": ["Tirer la jambe avec les bras en arrondissant les épaules."],
+      "precautions": ["Gardez la tête au sol en cas de douleur à la nuque."]
+    },
+    {
+      "id": "chat-vache",
+      "name": "Chat et vache",
+      "classicName": "Cat-cow",
+      "level": "debutant",
+      "zones": ["dos"],
+      "goals": ["dos", "souplesse", "detente"],
+      "principles": ["respiration", "fluidite", "concentration"],
+      "durationSec": 60,
+      "repetitions": "6 à 8 fois",
+      "poses": ["quadruped-cow", "quadruped-cat"],
+      "frameMs": 3000,
+      "summary": "Mobiliser toute la colonne à quatre pattes, en douceur.",
+      "steps": [
+        "À quatre pattes, mains sous les épaules, genoux sous les hanches, dos plat.",
+        "En expirant, arrondissez le dos vers le plafond, la tête se relâche (chat).",
+        "En inspirant, creusez doucement le dos et allongez le regard vers l'avant (vache)."
+      ],
+      "breathing": "Expirez en arrondissant, inspirez en creusant.",
+      "mistakes": ["Creuser trop fort le bas du dos.", "Plier les coudes."],
+      "precautions": ["Mettez un coussin sous les genoux si besoin."]
+    }
+  ]
+}

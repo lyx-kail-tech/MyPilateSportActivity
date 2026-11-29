@@ -1,0 +1,41 @@
+{
+  "formatVersion": "1.0.0",
+  "principles": [
+    {
+      "id": "respiration",
+      "name": "Respiration",
+      "summary": "Inspirer par le nez en ouvrant les côtes sur les côtés, expirer longuement par la bouche.",
+      "detail": "La respiration thoracique latérale garde le ventre engagé pendant tout le mouvement. On expire en général pendant l'effort, et on ne bloque jamais sa respiration."
+    },
+    {
+      "id": "centrage",
+      "name": "Centrage",
+      "summary": "Tout part du centre : abdominaux profonds, plancher pelvien, bas du dos et fessiers.",
+      "detail": "Ce « centre » (powerhouse) reste activé pendant l'exercice, sans être contracté au maximum : vous devez pouvoir parler."
+    },
+    {
+      "id": "controle",
+      "name": "Contrôle",
+      "summary": "Chaque geste est volontaire, sans élan ni à-coup.",
+      "detail": "Joseph Pilates appelait sa méthode « Contrology ». Mieux vaut un mouvement plus petit et maîtrisé qu'une grande amplitude subie."
+    },
+    {
+      "id": "concentration",
+      "name": "Concentration",
+      "summary": "Porter son attention sur la zone qui travaille et sur l'alignement.",
+      "detail": "Pensez à ce que fait chaque partie du corps, y compris celles qui doivent rester immobiles."
+    },
+    {
+      "id": "precision",
+      "name": "Précision",
+      "summary": "Soigner la position de départ, le trajet et la position d'arrivée.",
+      "detail": "La qualité prime sur le nombre de répétitions : quelques répétitions précises valent mieux qu'une série bâclée."
+    },
+    {
+      "id": "fluidite",
+      "name": "Fluidité",
+      "summary": "Enchaîner les mouvements sans saccade, au rythme de la respiration.",
+      "detail": "Le mouvement est continu, comme une vague. Épaules relâchées, respiration libre : si ce n'est pas le cas, ralentissez."
+    }
+  ]
+}
