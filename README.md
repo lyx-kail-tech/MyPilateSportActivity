@@ -2,6 +2,8 @@
 
 # Axis — Pilates et suivi d'activité
 
+> *May the core be with you.*
+
 Application mobile personnelle (Android d'abord) : exercices de Pilates au tapis illustrés et animés,
 puis podomètre. **Sans compte, sans serveur, sans publicité** : les données restent sur le téléphone,
 dans une base chiffrée.

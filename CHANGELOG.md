@@ -5,6 +5,9 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), ver
 
 ## [Non publié]
 
+### Ajouté
+- Accroche « May the core be with you. » sur l'écran d'accueil, dans « À propos » et dans le README.
+
 ### Corrigé
 - Build EAS impossible depuis GitHub : l'application est reliée au projet Expo `axis`
   (compte `lyx-kail-tech`, `owner` et `extra.eas.projectId` dans `app.config.ts`).

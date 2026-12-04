@@ -2,12 +2,14 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
 
+import { TAGLINE } from '@/core/brand';
 import { useProfile } from '@/features/profile/profile-context';
 import { AppText, Button, Card, Screen } from '@/ui/components';
-import { Brand } from '@/ui/theme';
+import { Brand, usePalette } from '@/ui/theme';
 
 /** Premier lancement : présentation et précautions à accepter avant d'utiliser l'app. */
 export default function Bienvenue() {
+  const p = usePalette();
   const { profile, update } = useProfile();
   const [busy, setBusy] = useState(false);
 
@@ -41,6 +43,9 @@ export default function Bienvenue() {
         </Svg>
         <AppText variant="title" style={{ marginTop: 12 }}>
           Bienvenue dans Axis
+        </AppText>
+        <AppText variant="label" style={{ color: p.primary, fontStyle: 'italic', marginBottom: 4 }}>
+          {TAGLINE}
         </AppText>
         <AppText muted style={{ textAlign: 'center' }}>
           Pilates au tapis et suivi de vos pas, sans compte et sans publicité.

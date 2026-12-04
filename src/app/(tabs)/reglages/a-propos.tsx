@@ -1,3 +1,4 @@
+import { TAGLINE } from '@/core/brand';
 import { getVersions } from '@/core/version';
 import { AppText, Card, Screen } from '@/ui/components';
 
@@ -7,6 +8,9 @@ export default function APropos() {
     <Screen>
       <Card>
         <AppText variant="heading">Axis</AppText>
+        <AppText muted style={{ fontStyle: 'italic' }}>
+          {TAGLINE}
+        </AppText>
         <AppText>Pilates au tapis et suivi d'activité.</AppText>
         <AppText muted>Version {v.appVersion}</AppText>
         <AppText muted variant="caption">
